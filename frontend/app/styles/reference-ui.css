@@ -1,0 +1,35 @@
+:root{--bg:#0b0b12;--panel:#12121c;--line:#252437;--soft:#a5a3bd;--white:#f7f5ff;--blue:#6947ff;--cyan:#32c5f4;--purple:#a344ff}
+body{background:#0b0b12;color:#f7f5ff;font-family:Arial,Helvetica,sans-serif}
+.studio-shell,.settings-shell,.dashboard-shell{background:radial-gradient(ellipse at 75% -10%,#291c70 0,transparent 34%),#0b0b12}
+.studio-topbar{height:78px;background:#10101a;border-color:#252437;padding-inline:24px;box-shadow:0 8px 40px #07070c80}
+.brand-mark{background:linear-gradient(140deg,#9846ff,#4636f4);border:0;border-radius:9px;box-shadow:0 0 28px #7843ff55}
+.studio-topnav a,.subtle-button,.outline-button,.text-action,.select-chip{border-radius:10px}
+.studio-topnav .topnav-active,.studio-topnav a:hover{background:#302064;border-color:#5235b2;color:white}
+.studio-grid{grid-template-columns:225px minmax(0,1fr);gap:0;min-height:calc(100vh - 78px)}
+.project-rail,.inspector-panel{background:#10101a;border-color:#252437;padding:20px 15px}
+.editor-pane{padding:21px clamp(15px,1.5vw,24px) 26px}
+.editor-titlebar h1,.settings-heading h1{font-size:28px;letter-spacing:-1px}
+.script-panel,.scene-panel,.dashboard-card,.engine-card{background:linear-gradient(145deg,#171724,#11111a);border-color:#29283c;border-radius:15px;box-shadow:0 12px 34px #05050b45}
+.script-panel{padding:19px}.scene-panel{padding:17px}
+.title-input,.field-select,.script-input,.scene-edit-input{background:#10101a;border-color:#302e45;border-radius:9px}
+.script-input{min-height:145px}.button-gradient,.button-blue{background:linear-gradient(100deg,#a238ef,#6045ff 67%,#39b9f2);border-radius:10px;box-shadow:0 8px 24px #7139ef40}
+.new-project-button{border-radius:9px;background:#191824}.project-item-active{background:#282046;border-color:#5033ac}
+.scene-card,.job-status-panel,.output-panel{border-radius:12px;border-color:#29283b;background:#151520}
+.preview-stage{border-radius:12px;overflow:hidden;background:#08080d;border-color:#302c47}.preview-empty{min-height:260px;background:radial-gradient(ellipse at 50% 75%,#663b8040,transparent 60%),linear-gradient(180deg,#141a35,#21172f 65%,#07080f)}
+.preview-orbit,.empty-scene-icon,.output-icon{border-radius:12px;background:#2b1c50;color:#c28aff}
+.inspector-visual{border-radius:11px;background:linear-gradient(#18243c,#a55f9b 58%,#f7ad78)}
+.inspector-panel{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:0 20px;border-top:1px solid #252437;border-left:0}
+.inspector-title,.inspector-bottom{grid-column:1/-1}
+.inspector-visual{height:86px}
+.editor-titlebar{margin-bottom:12px}
+.editor-panels{gap:12px}
+.scene-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:9px}
+.scene-card{min-width:0}
+.script-actions .button-gradient{background:linear-gradient(100deg,#a238ef,#6045ff 67%,#39b9f2)}
+.studio-footer{font-size:8px}
+.landing{background:radial-gradient(ellipse 55% 48% at 80% 15%,#302076 0,transparent 75%),#0b0b12}
+.landing-nav{height:76px}.button-blue,.nav-outline{border-radius:11px}
+.auth-shell{background:radial-gradient(ellipse at 50% 5%,#292064 0,transparent 48%),#0b0b12}.auth-card{border-color:#383056;border-radius:16px;background:#13121d}
+.dashboard-card{border-radius:14px}
+@media(max-width:1050px){.studio-grid{grid-template-columns:190px minmax(0,1fr)}.inspector-panel{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.inspector-title,.inspector-bottom{grid-column:1/-1}}
+@media(max-width:700px){.studio-grid{grid-template-columns:1fr}.project-rail{grid-row:auto}.inspector-panel{grid-column:1;display:block}.studio-topbar{padding-inline:12px;gap:10px}.editor-panels{grid-template-columns:1fr}}
